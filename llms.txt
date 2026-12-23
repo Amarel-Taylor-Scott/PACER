@@ -1,0 +1,57 @@
+# PACER
+
+> Front door to three repositories about PACER (Profile, Adapt, Compute, Evaluate, Re-profile, +1). Descriptions are taken from those repositories.
+
+## Graph files
+
+- [graph/items.jsonl](graph/items.jsonl): one item a line (repositories and their main files).
+- [graph/connections.jsonl](graph/connections.jsonl): one connection a line.
+
+## continuously-variable-pacer-architecture
+
+- [continuously-variable-pacer-architecture](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture): Continuously variable PACER (model, harness, hybrid adaptive MoE) reference architecture, 2-page brief, and kaggle-benchmarks SDK evaluation contract.
+- [What continuously variable PACER is](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/README.md): Architecture overview, Dual-PACER specification, published empirical ablations, and honest long-run evidence floors.
+- [2-page PDF brief](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/docs/Continuously_Variable_PACER_MoE_Architecture_and_Verification_2026.pdf): 2-page print-ready brief.
+- [Attribution and prior art](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Clean-room originality declaration and foundational prior-art citations.
+- [src/adaptive_loop](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/tree/main/src/adaptive_loop): Continuously variable PACER reference architecture, Dual-PACER router, and multi-axis scoring contract.
+- [Dual-PACER router](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/src/adaptive_loop/dual_pacer_recursive_router.py): Dual-PACER simulator: In-Model Prelude-Gated Recurrence + In-Harness 4-Regime Cost/Confidence Router.
+- [Adaptive controller](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/src/adaptive_loop/adaptive_controller.py): Domain-agnostic reference controllers for continuously variable PACER (model, harness, hybrid).
+- [Grid policy loader](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/src/adaptive_loop/grid_policy.py): Externalized configuration settings grid loader with runtime clamping and cell digests.
+- [Scoring contract](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/src/adaptive_loop/scoring_contract.py): Domain-agnostic evaluation contract for multi-axis scoring, equal-weight grouping, and order sensitivity.
+- [kaggle-benchmarks adapter](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/src/adaptive_loop/kaggle_benchmarks_adapter.py): Adapter bridging the multi-axis investigative scoring contract to the open-source kaggle-benchmarks SDK.
+- [Dual-PACER grid](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/config/dual_pacer_recursive_grid.json): Declarative configuration settings grid for Dual-PACER combining In-Model Prelude-Gated Recurrence (R0..R3) and In-Harness 4-Regime Cost/Confidence Routing.
+- [Adaptive policy grid](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/config/adaptive_policy_grid.json): Multi-dimensional configuration grid for continuously variable PACER controllers across model, harness, and hybrid execution modes.
+- [Evaluation contract grid](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/config/evaluation_contract_grid.json): Declarative configuration grid for multi-axis investigative evaluation, equal-weight group aggregation, matched random draws, and record-order sensitivity verification.
+- [Unit tests (architecture)](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/tree/main/tests): Unit tests and mechanical conformance gates; the workloads in them are synthetic domain-agnostic vectors.
+- [Agent skill (architecture)](https://github.com/Amarel-Taylor-Scott/continuously-variable-pacer-architecture/blob/main/SKILL.md): Agent skill specification, Dual-PACER quickstart, and conformance guarantees.
+
+## pacer-ach-safety-verifier
+
+- [pacer-ach-safety-verifier](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier): Pure-stdlib synthetic 128-item ACH adversarial + benign-twin generator, 4-stage pre-split collision certifier, zero-PII guard, and deterministic PACER-in-Harness causal gate.
+- [ACH safety verifier overview](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/README.md): The repository page: stress-test tables with evidence class tags, local verification gates, quickstart and layout.
+- [Evaluation grid](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/config/eval_grid.json): Declarative NodeGrid, ParameterBounds, v2 OCR/equivalence and F1..F8 templates.
+- [Computer-use ACH grid](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/config/computer_use_ach_grid.json): Configuration for the Computer-Use screen-action gate, with a 70.0 default usable floor on a 0-100 scale.
+- [Synthesizer](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/src/pacer_ach_verifier/synthesizer.py): Pure-stdlib declarative synthetic ACH adversarial and benign-twin situation synthesizer.
+- [Collision certifier](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/src/pacer_ach_verifier/certifier.py): Four-stage fail-closed pre-split collision and ACH parity certifier.
+- [PII guard](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/src/pacer_ach_verifier/pii_guard.py): Zero-PII and synthetic-only provenance guardrail scanner.
+- [v1 verifier](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/src/pacer_ach_verifier/verifier.py): Deterministic label-blind PACER-in-Harness (Way B) 4-regime causal safety verifier.
+- [v2 hardened verifier](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/src/pacer_ach_verifier/hardened_verifier.py): Hardened v2 raw-text deterministic PACER-in-Harness causal verifier and fail-closed abstention module.
+- [Computer-use gate](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/src/pacer_ach_verifier/computer_use_ach.py): Computer-Use screen-action ACH competing-hypothesis verifier with 0-100 analog confidence and JCS receipts.
+- [Pipeline](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/src/pacer_ach_verifier/pipeline.py): End-to-end pure-stdlib synthesis, zero-PII audit, 4-stage collision certification, and PACER grading pipeline.
+- [Command line](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/src/pacer_ach_verifier/cli.py): CLI entry point for pacer-ach-safety-verifier.
+- [Unit tests (verifier)](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/tree/main/tests): Test suite for the verifier and for the Computer-Use screen-action gate.
+- [Agent skill (verifier)](https://github.com/Amarel-Taylor-Scott/pacer-ach-safety-verifier/blob/main/SKILL.md): Skill to synthesize zero-PII ACH adversarial evaluation sets, run collision certification, verify envelopes, or gate Computer-Use screen actions.
+
+## q4-i2-dp-recursive-pacer
+
+- [q4-i2-dp-recursive-pacer](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer): Grid-governed PyTorch reference micro-benchmark, Gate-0 pre-registration harness, and Colab GPU notebook for the proposed Q4-I2-DP Recursive Hybrid Dual-PACER architecture.
+- [Q4-I2-DP overview](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/README.md): The repository page for the proposed Q4-I2-DP architecture, which separates measured reference results from proposed designs.
+- [Architecture specification](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/docs/ARCHITECTURE_SPEC.md): Open-Source Research Blueprint + Reference Micro-Benchmark for the Recursive Hybrid Dual-PACER architecture.
+- [Preprint (LaTeX source)](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/preprint/pacer_q4_i2_dp_preprint.tex): Dual PACER (Q4-I2-DP): Coupling Adaptive Depth-Recurrent Hybrid Models with Fail-Closed Deterministic Verification Under Adversarial, Noisy OCR, and Multilingual Shift.
+- [Colab notebook, Gate-1](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/notebooks/q4_i2_dp_gate1_colab.ipynb): Q4-I2-DP Gate-1 Single-GPU Micro-Benchmark (Google Colab T4 / L4 / A100); a standalone prototype verification, not a full-scale 30B trained model.
+- [Micro-benchmark grid](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/config/microbench_grid.json): Declarative NodeGrid and ParameterBounds configuration.
+- [Reference micro-benchmarks](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/src/q4_i2_dp/microbench.py): Gate-1 CPU reference micro-benchmarks and Google Colab GPU notebook emitter.
+- [Reference model prototype](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/src/q4_i2_dp/model.py): Reference PyTorch prototype of the Q4-I2-DP 3:1 hybrid macro-block and weight-shared recurrent core.
+- [Pre-registration generator](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/src/q4_i2_dp/prereg.py): Gate-0 deterministic pre-registration manifest generator (Resolution-IV SCREEN + disjoint CONFIRM seeds).
+- [Command line](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/blob/main/src/q4_i2_dp/bench.py): CLI entry point for Q4-I2-DP Gate-0 pre-registration and Gate-1 reference micro-benchmark.
+- [Unit tests (Q4-I2-DP)](https://github.com/Amarel-Taylor-Scott/q4-i2-dp-recursive-pacer/tree/main/tests): Unit tests for the Q4-I2-DP reference micro-benchmark and pre-registration.
